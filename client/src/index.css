@@ -1,0 +1,517 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LIGHT MODE - Modern Vibrant Healthcare Theme */
+:root {
+  --button-outline: rgba(0,0,0, .12);
+  --badge-outline: rgba(0,0,0, .06);
+
+  /* Automatic computation of border around primary / danger buttons */
+  --opaque-button-border-intensity: -8; /* In terms of percentages */
+
+  /* Backgrounds applied on top of other backgrounds when hovered/active */
+  --elevate-1: rgba(52, 152, 219, .06);
+  --elevate-2: rgba(52, 152, 219, .12);
+
+  --background: 210 25% 97%;
+
+  --foreground: 210 30% 14%;
+
+  --border: 210 20% 89%;
+
+  --card: 0 0% 100%;
+
+  --card-foreground: 210 30% 14%;
+
+  --card-border: 210 15% 92%;
+
+  --sidebar: 210 30% 96%;
+
+  --sidebar-foreground: 210 30% 14%;
+
+  --sidebar-border: 210 20% 89%;
+
+  --sidebar-primary: 188 74% 44%;
+
+  --sidebar-primary-foreground: 0 0% 100%;
+
+  --sidebar-accent: 210 25% 90%;
+
+  --sidebar-accent-foreground: 210 30% 14%;
+
+  --sidebar-ring: 188 74% 44%;
+
+  --popover: 0 0% 100%;
+
+  --popover-foreground: 210 30% 14%;
+
+  --popover-border: 210 15% 92%;
+
+  --primary: 188 74% 44%;
+
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 278 64% 66%;
+
+  --secondary-foreground: 0 0% 100%;
+
+  --muted: 210 20% 94%;
+
+  --muted-foreground: 210 15% 50%;
+
+  --accent: 14 84% 62%;
+
+  --accent-foreground: 0 0% 100%;
+
+  --destructive: 0 84% 60%;
+
+  --destructive-foreground: 0 0% 100%;
+
+  --input: 210 20% 90%;
+  --ring: 188 74% 44%;
+  --chart-1: 188 74% 44%;
+  --chart-2: 14 84% 62%;
+  --chart-3: 278 64% 66%;
+  --chart-4: 142 71% 45%;
+  --chart-5: 38 92% 55%;
+
+  --font-sans: Inter, system-ui, -apple-system, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: .5rem; /* 8px */
+  --shadow-2xs: 0px 1px 2px 0px hsl(220 43% 11% / 0.05);
+  --shadow-xs: 0px 1px 3px 0px hsl(220 43% 11% / 0.1), 0px 1px 2px 0px hsl(220 43% 11% / 0.06);
+  --shadow-sm: 0px 1px 3px 0px hsl(220 43% 11% / 0.1), 0px 1px 2px 0px hsl(220 43% 11% / 0.06);
+  --shadow: 0px 4px 6px -1px hsl(220 43% 11% / 0.1), 0px 2px 4px -1px hsl(220 43% 11% / 0.06);
+  --shadow-md: 0px 4px 6px -1px hsl(220 43% 11% / 0.1), 0px 2px 4px -1px hsl(220 43% 11% / 0.06);
+  --shadow-lg: 0px 10px 15px -3px hsl(220 43% 11% / 0.1), 0px 4px 6px -2px hsl(220 43% 11% / 0.05);
+  --shadow-xl: 0px 20px 25px -5px hsl(220 43% 11% / 0.1), 0px 10px 10px -5px hsl(220 43% 11% / 0.04);
+  --shadow-2xl: 0px 25px 50px -12px hsl(220 43% 11% / 0.25);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+
+  /* Automatically computed borders - intensity can be controlled by the user by the --opaque-button-border-intensity setting */
+
+  /* Fallback for older browsers */
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+}
+
+.dark {
+  --button-outline: rgba(255,255,255, .12);
+  --badge-outline: rgba(255,255,255, .06);
+
+  --opaque-button-border-intensity: 9;  /* In terms of percentages */
+
+  /* Backgrounds applied on top of other backgrounds when hovered/active */
+  --elevate-1: rgba(52, 152, 219, .08);
+  --elevate-2: rgba(52, 152, 219, .15);
+
+  --background: 210 30% 8%;
+
+  --foreground: 0 0% 96%;
+
+  --border: 210 25% 18%;
+
+  --card: 210 28% 12%;
+
+  --card-foreground: 0 0% 96%;
+
+  --card-border: 210 25% 20%;
+
+  --sidebar: 210 32% 10%;
+
+  --sidebar-foreground: 0 0% 96%;
+
+  --sidebar-border: 210 25% 18%;
+
+  --sidebar-primary: 188 74% 52%;
+
+  --sidebar-primary-foreground: 0 0% 100%;
+
+  --sidebar-accent: 210 25% 16%;
+
+  --sidebar-accent-foreground: 0 0% 96%;
+
+  --sidebar-ring: 188 74% 52%;
+
+  --popover: 210 28% 14%;
+
+  --popover-foreground: 0 0% 96%;
+
+  --popover-border: 210 25% 22%;
+
+  --primary: 188 74% 52%;
+
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 278 64% 72%;
+
+  --secondary-foreground: 210 30% 14%;
+
+  --muted: 210 25% 16%;
+
+  --muted-foreground: 210 10% 72%;
+
+  --accent: 14 84% 68%;
+
+  --accent-foreground: 0 0% 100%;
+
+  --destructive: 0 84% 65%;
+
+  --destructive-foreground: 0 0% 100%;
+
+  /* Used as the border around inputs. Dark mode: Should be a border that is light enough to have high contrast when rendered on a --card background. More contrast than standard --border */
+  --input: 210 25% 28%;
+  --ring: 188 74% 52%;
+  --chart-1: 188 74% 52%;
+  --chart-2: 14 84% 68%;
+  --chart-3: 278 64% 72%;
+  --chart-4: 142 71% 55%;
+  --chart-5: 38 92% 65%;
+
+  --shadow-2xs: 0px 1px 2px 0px hsl(220 43% 11% / 0.1);
+  --shadow-xs: 0px 1px 3px 0px hsl(220 43% 11% / 0.2), 0px 1px 2px 0px hsl(220 43% 11% / 0.12);
+  --shadow-sm: 0px 1px 3px 0px hsl(220 43% 11% / 0.2), 0px 1px 2px 0px hsl(220 43% 11% / 0.12);
+  --shadow: 0px 4px 6px -1px hsl(220 43% 11% / 0.2), 0px 2px 4px -1px hsl(220 43% 11% / 0.12);
+  --shadow-md: 0px 4px 6px -1px hsl(220 43% 11% / 0.2), 0px 2px 4px -1px hsl(220 43% 11% / 0.12);
+  --shadow-lg: 0px 10px 15px -3px hsl(220 43% 11% / 0.2), 0px 4px 6px -2px hsl(220 43% 11% / 0.1);
+  --shadow-xl: 0px 20px 25px -5px hsl(220 43% 11% / 0.2), 0px 10px 10px -5px hsl(220 43% 11% / 0.08);
+  --shadow-2xl: 0px 25px 50px -12px hsl(220 43% 11% / 0.4);
+
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+
+  /* Smooth animations for all elements */
+  *, *::before, *::after {
+    transition: color 0.2s ease-in-out, background-color 0.2s ease-in-out, 
+                border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out,
+                transform 0.2s ease-in-out, opacity 0.2s ease-in-out;
+  }
+
+  /* Enhanced focus states */
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  [role="button"]:focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+    transition: outline 0.2s ease-in-out;
+  }
+
+  /* Smooth page transitions */
+  body > div {
+    animation: fadeIn 0.3s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Modern glassmorphism effects for cards */
+  .card-glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .dark .card-glass {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+/**
+ * Using the elevate system.
+ * Automatic contrast adjustment.
+ *
+ * <element className="hover-elevate" />
+ * <element className="active-elevate-2" />
+ *
+ * // Using the tailwind utility when a data attribute is "on"
+ * <element className="toggle-elevate data-[state=on]:toggle-elevated" />
+ * // Or manually controlling the toggle state
+ * <element className="toggle-elevate toggle-elevated" />
+ *
+ * Elevation systems have to handle many states.
+ * - not-hovered, vs. hovered vs. active  (three mutually exclusive states)
+ * - toggled or not
+ * - focused or not (this is not handled with these utilities)
+ *
+ * Even without handling focused or not, this is six possible combinations that
+ * need to be distinguished from eachother visually.
+ */
+@layer utilities {
+
+  /* Hide ugly search cancel button in Chrome until we can style it properly */
+  input[type="search"]::-webkit-search-cancel-button {
+    @apply hidden;
+  }
+
+  /* Placeholder styling for contentEditable div */
+  [contenteditable][data-placeholder]:empty::before {
+    content: attr(data-placeholder);
+    color: hsl(var(--muted-foreground));
+    pointer-events: none;
+  }
+
+  /* Modern animation utilities */
+  .animate-slide-up {
+    animation: slideUp 0.3s ease-out;
+  }
+
+  .animate-slide-down {
+    animation: slideDown 0.3s ease-out;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.2s ease-out;
+  }
+
+  .animate-bounce-in {
+    animation: bounceIn 0.4s ease-out;
+  }
+
+  .animate-pulse-glow {
+    animation: pulseGlow 2s ease-in-out infinite;
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes bounceIn {
+    0% {
+      opacity: 0;
+      transform: scale(0.3);
+    }
+    50% {
+      transform: scale(1.05);
+    }
+    70% {
+      transform: scale(0.9);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes pulseGlow {
+    0%, 100% {
+      box-shadow: 0 0 5px hsl(var(--primary) / 0.5);
+    }
+    50% {
+      box-shadow: 0 0 20px hsl(var(--primary) / 0.8), 0 0 30px hsl(var(--primary) / 0.6);
+    }
+  }
+
+  /* Modern hover effects */
+  .hover-lift {
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px hsl(var(--foreground) / 0.1);
+  }
+
+  .hover-glow:hover {
+    box-shadow: 0 0 20px hsl(var(--primary) / 0.3);
+  }
+
+  /* Modern gradient utilities */
+  .gradient-primary {
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--chart-2)));
+  }
+
+  .gradient-accent {
+    background: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--secondary)));
+  }
+
+  .gradient-teal-emerald {
+    background: linear-gradient(135deg, hsl(188 74% 44%), hsl(142 71% 45%));
+  }
+
+  .gradient-orchid-coral {
+    background: linear-gradient(135deg, hsl(278 64% 66%), hsl(14 84% 62%));
+  }
+
+  .gradient-hero {
+    background: linear-gradient(135deg, hsl(188 74% 44%) 0%, hsl(278 64% 66%) 50%, hsl(14 84% 62%) 100%);
+  }
+
+  /* Interactive button enhancements */
+  .btn-modern {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--chart-2)));
+    box-shadow: 0 4px 15px hsl(var(--primary) / 0.3);
+  }
+
+  .btn-modern::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+  }
+
+  .btn-modern:hover::before {
+    left: 100%;
+  }
+
+  .btn-modern:hover {
+    box-shadow: 0 6px 25px hsl(var(--primary) / 0.4);
+    transform: translateY(-1px);
+  }
+
+  /* .no-default-hover-elevate/no-default-active-elevate is an escape hatch so consumers of
+   * buttons/badges can remove the automatic brightness adjustment on interactions
+   * and program their own. */
+  .no-default-hover-elevate {}
+
+  .no-default-active-elevate {}
+
+
+  /**
+   * Toggleable backgrounds go behind the content. Hoverable/active goes on top.
+   * This way they can stack/compound. Both will overlap the parent's borders!
+   * So borders will be automatically adjusted both on toggle, and hover/active,
+   * and they will be compounded.
+   */
+  .toggle-elevate::before,
+  .toggle-elevate-2::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    /*border-radius: inherit;   match rounded corners */
+    border-radius: inherit;
+    z-index: -1;
+    /* sits behind content but above backdrop */
+  }
+
+  .toggle-elevate.toggle-elevated::before {
+    background-color: var(--elevate-2);
+  }
+
+  /* If there's a 1px border, adjust the inset so that it covers that parent's border */
+  .border.toggle-elevate::before {
+    inset: -1px;
+  }
+
+  /* Does not work on elements with overflow:hidden! */
+  .hover-elevate:not(.no-default-hover-elevate),
+  .active-elevate:not(.no-default-active-elevate),
+  .hover-elevate-2:not(.no-default-hover-elevate),
+  .active-elevate-2:not(.no-default-active-elevate) {
+    position: relative;
+    z-index: 0;
+  }
+
+  .hover-elevate:not(.no-default-hover-elevate)::after,
+  .active-elevate:not(.no-default-active-elevate)::after,
+  .hover-elevate-2:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:not(.no-default-active-elevate)::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    /*border-radius: inherit;   match rounded corners */
+    border-radius: inherit;
+    z-index: 999;
+    /* sits in front of content */
+  }
+
+  .hover-elevate:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-1);
+  }
+
+  .hover-elevate-2:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-2);
+  }
+
+  /* If there's a 1px border, adjust the inset so that it covers that parent's border */
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate-2:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate-2:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
+    inset: -1px;
+  }
+}
